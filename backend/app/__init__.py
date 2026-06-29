@@ -1,0 +1,1 @@
+"""CareerKundi backend application package."""
